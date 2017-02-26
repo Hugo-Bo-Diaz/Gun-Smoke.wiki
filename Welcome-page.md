@@ -17,5 +17,5 @@ The sections of this wiki are:
 [-Design](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/wiki/Design)  
 [-UI](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/wiki/UI)  
 [-Audio](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/wiki/Audio)  
-[-Art]()  
+[-Art](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/wiki/Art)  
 
