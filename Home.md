@@ -14,7 +14,7 @@ Raul Morente (Code)
 The sections of this wiki are:
   
 [-General analysis](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/wiki/General-Analysis)  
-[-Design]()  
+[-Design](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/wiki/Design)  
 [-UI]()  
 [-Audio]()  
 [-Art]()  
