@@ -3,7 +3,7 @@ Gun.smoke is an arcade game that is about going through a western-styled city sh
 
 screenshot
 
-![Screenshot](https://drive.google.com/open?id=0B93LOeqNRimqWW9WS3NHT1ItYjA)
+![Screenshot](https://lh6.googleusercontent.com/KNQDIE4VlJy1ps16OkFNkM1sIos6euth5WpXCXFjyeP7prmd_5GgWVA5DpfaI8kEfNbyGXG_BJxNvLc=w1366-h638-rw)
 
 The group that is no this project and their roles are:  
 Hugo Bó (Managment)  
