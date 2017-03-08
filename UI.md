@@ -1,2 +1,23 @@
-Here we will write about the UI  
-(W.I.P.)
+You can find the UI images in our repository.  
+(warning)  
+This is a warning at the start of the world version of gun.smoke.  
+(start)(coins1/2)  
+After the message the screen plays a little cycle with the scores and some gameplay
+(start1)
+When the player puts in one coin the screen changes to this instead. Here are some examples.  
+(some boss faces)
+After the player hits start the machine will start showing the faces of the bosses in the game.
+(final)
+When the player dies if his score is worthy of the highscore table the game will ask for a three letters message  
+(gameplayss)
+Here we have the general HUD for the player:
+1-Player
+2-Boss
+3-Boss health
+4-Score
+5-Highest score
+6-Number of lifes
+7-Number of boots
+8-Number of rifles
+(end)
+This is the screen the player gets if he beats the game, the letters write down slowly filling the screen. It ends saying that this won't be the last capcom game and that the player should be looking forward to that.
