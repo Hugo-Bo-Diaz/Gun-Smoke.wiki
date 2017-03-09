@@ -1,7 +1,7 @@
 You can find the UI images in our repository.  
 ![Warning](http://i.imgur.com/qF1coYy.png).  
 This is a warning at the start of the world version of gun.smoke.  
-(start)(coins1/2)  
+(start)![Coins screen](http://i.imgur.com/oF1tUpo.png).  
 After the message the screen plays a little cycle with the scores and some gameplay footage.  
 (start1)  
 When the player puts in one coin the screen changes to this instead. Here are some examples.  
