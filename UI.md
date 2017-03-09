@@ -5,11 +5,11 @@ This is a warning at the start of the world version of gun.smoke.
 After the message the screen plays a little cycle with the high scores and some gameplay footage.  
 ![when coin inserted](http://i.imgur.com/6HyBHOn.png)  
 When the player puts in one coin the screen changes to this instead. Here are some examples.  
-(some boss faces)  
+![boss_face](http://i.imgur.com/6HyBHOn.png) ![boss_face](http://i.imgur.com/6HyBHOn.png)  
 After the player hits start the machine will start showing the faces of the bosses in the game.  
-(final)  
+![final](http://i.imgur.com/9bbLSD6.png)  
 When the player dies if his score is worthy of the highscore table the game will ask for a three letters message  
-(gameplayss)  
+![HUD](http://i.imgur.com/xNQVd9d.png)  
 Here we have the general HUD for the player:  
 1-Player  
 2-Boss  
