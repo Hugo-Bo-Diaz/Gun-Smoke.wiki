@@ -1,4 +1,4 @@
-You can find the UI images in our repository.  
+Welcome to the User interaction section of the wiki, here you can see how the game interacts with the player.  
 ![Warning](http://i.imgur.com/qF1coYy.png).  
 This is a warning at the start of the world version of gun.smoke.  
 ![Highscores](http://i.imgur.com/PNeVlh3.png) ![Coins screen](http://i.imgur.com/oF1tUpo.png).  
