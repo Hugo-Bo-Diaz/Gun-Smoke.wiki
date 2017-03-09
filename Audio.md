@@ -5,7 +5,7 @@ The soundtrack for the arcade version was composed by Ayako Mori. In the followi
 
 [Gun.Smoke: Music](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/tree/master/Gun.Smoke_Audio/Gun.Smoke_music)
 
-1. 1. 1. 1. 1. 
+01. - Credit - Gun.Smoke (Arcade) - Soundtrack - Arcade
 
 # **SFX**
 
