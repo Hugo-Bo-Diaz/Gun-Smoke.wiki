@@ -15,7 +15,7 @@ The group that is in this project and their roles are:
 [https://github.com/Esthara] 
 
 * Raul Morente (Code)
-[https://github.com/raulmorente]
+[Github](https://github.com/raulmorente)
 
 The sections of this wiki are:
   
