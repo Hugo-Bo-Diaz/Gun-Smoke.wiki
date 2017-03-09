@@ -1,5 +1,5 @@
 You can find the UI images in our repository.  
-![Warning](http://imgur.com/qF1coYy).  
+![Warning](http://i.imgur.com/qF1coYy.png).  
 This is a warning at the start of the world version of gun.smoke.  
 (start)(coins1/2)  
 After the message the screen plays a little cycle with the scores and some gameplay footage.  
