@@ -9,8 +9,8 @@ When the player puts in one coin the screen changes to this instead. Here are so
 After the player hits start the machine will start showing the faces of all the bosses in the game, then it will display the stage presentation with the target of that stage, like in the second image.  
 ![stage end](http://i.imgur.com/26u1rh4.png)    
 If you finish a stage successfully a little cinematic appears shooting the sign that was presented of the boss of the stage.  
-![final](http://i.imgur.com/9bbLSD6.png)  
-When the player dies if his score is worthy of the highscore table the game will ask for a three letters message  
+![final](http://i.imgur.com/2YPIdNU.png)  
+When the player dies if his score is worthy of the highscore table the game will ask for a three letters message that will be registered as highscore  
 ![HUD](http://i.imgur.com/YcPbZpl.jpg)  
 Here we have the general HUD for the player:  
 1-Player  
