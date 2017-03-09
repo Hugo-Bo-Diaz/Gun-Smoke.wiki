@@ -5,13 +5,13 @@ Gun.smoke is an arcade game that is about going through a western-styled city sh
 
 The group that is in this project and their roles are:  
 
-* Hugo Bó (Managment) 
+* Hugo Bó (Managment)
 [https://github.com/Hugo-Bo-Diaz]
  
-* Oscar Izquierdo(QA)  
+* Oscar Izquierdo(QA)
 [https://github.com/oscarizqui11]
 
-* Esther Martín (Art) 
+* Esther Martín (Art)
 [https://github.com/Esthara] 
 
 * Raul Morente (Code)
