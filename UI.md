@@ -2,8 +2,8 @@ You can find the UI images in our repository.
 ![Warning](http://i.imgur.com/qF1coYy.png).  
 This is a warning at the start of the world version of gun.smoke.  
 ![Highscores](http://i.imgur.com/PNeVlh3.png) ![Coins screen](http://i.imgur.com/oF1tUpo.png).  
-After the message the screen plays a little cycle with the scores and some gameplay footage.  
-(start1)  
+After the message the screen plays a little cycle with the high scores and some gameplay footage.  
+![when coin inserted](http://i.imgur.com/6HyBHOn.png)  
 When the player puts in one coin the screen changes to this instead. Here are some examples.  
 (some boss faces)  
 After the player hits start the machine will start showing the faces of the bosses in the game.  
