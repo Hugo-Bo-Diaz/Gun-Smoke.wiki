@@ -1,2 +1,1 @@
-Here we will write about art  
-(W.I.P.)
+# Art style
