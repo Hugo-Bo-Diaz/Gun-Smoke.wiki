@@ -21,23 +21,23 @@ The mood of this game is clearly old western. Every level is designed following 
 ##Level art
 
 All the levels follow the same style, as all of them have an old western theme, the most notable change is the scenery.
-In round 1 the player finds themselves in a classic old western town terrorized by Master and his bandits. The mood of this level stays neutral all the time as there is no major changes on it. 
+In round 1 the player finds themselves in a classic old western town terrorized by Master and his bandits. The mood of this level stays neutral all the time as there is no major changes on it. click [here](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/blob/master/Gun.Smoke_Images/Maps/map1.png)to see the map.
 
-In round 2 we find a train that has been taken by Ray and the player has to get to him in order to get the train back on track. This level’s mood it’s pretty similar to the first one.
+In round 2 we find a train that has been taken by Ray and the player has to get to him in order to get the train back on track. This level’s mood it’s pretty similar to the first one. click here to see the map.
 
-Round 3 is settled in a fielded canyon alongside a river. As they advance through it they encounter the Ninja the boss of the zone. This level’s mood is a happier one compared to the others as the dominant color on it is green and it’s the same through all the level.
+Round 3 is settled in a fielded canyon alongside a river. As they advance through it they encounter the Ninja the boss of the zone. This level’s mood is a happier one compared to the others as the dominant color on it is green and it’s the same through all the level. click here to see the map.
 
-In round 4 we go deeper and deeper into a dry canyon full of enemies, and some barrels. At the end of it we encounter Cutter, ready to throw his boomerangs. On this level we go back to a more neutral mood but darker than in round 1.
+In round 4 we go deeper and deeper into a dry canyon full of enemies, and some barrels. At the end of it we encounter Cutter, ready to throw his boomerangs. On this level we go back to a more neutral mood but darker than in round 1. click here to see the map.
 
 At the beginning of round 5, we are at the shore of a river with a destroyed town or ghost town alongside it which has been taken by Pig Joe. This round’s mood it’s pretty similar to the previous one but the river gives it a more positive feeling to it.
 
-In round 6 we find ourselves in the shore of another river alongside a dry field, on which some wood walls are settle. As we progress we slowly enter to a Native American village where we fight against Wolf chief. This round’s mood it’s mostly neutral except for a small part at the middle where it’s more positive.
+In round 6 we find ourselves in the shore of another river alongside a dry field, on which some wood walls are settle. As we progress we slowly enter to a Native American village where we fight against Wolf chief. This round’s mood it’s mostly neutral except for a small part at the middle where it’s more positive. click here to see the map.
 
-In round 7 we find ourselves in a canyon again but this one has some caves on in where enemies can hide and shoot you from there. On this level you have to kill Goldsmith, whose band has occupied that area. This round’s mood it’s very alike to the one in round 4, it’s neutral all the time.
+In round 7 we find ourselves in a canyon again but this one has some caves on in where enemies can hide and shoot you from there. On this level you have to kill Goldsmith, whose band has occupied that area. This round’s mood it’s very alike to the one in round 4, it’s neutral all the time. click here to see the map.
 
-In round 8 a green field can be appreciated at the beginning of it and as we progress we can see what it looks like a ranch with some enemy bulls. By the end we encounter Los Pubro at a entrance of a wooden building. This round is the one with the most happiest moods of all the others, because of the green color being the most notable one.
+In round 8 a green field can be appreciated at the beginning of it and as we progress we can see what it looks like a ranch with some enemy bulls. By the end we encounter Los Pubro at a entrance of a wooden building. This round is the one with the most happiest moods of all the others, because of the green color being the most notable one. click here to see the map.
 
-At round 9 we find another ghost town like in the fifth round. However this one lacks the river and we encounter Fatman at the end of it. I’d say this round is the one with the most darkest and sort of mysterious mood of all the game for the predominance of dark colors (mostly dark brown).
+At round 9 we find another ghost town like in the fifth round. However this one lacks the river and we encounter Fatman at the end of it. I’d say this round is the one with the most darkest and sort of mysterious mood of all the game for the predominance of dark colors (mostly dark brown). click here to see the map.
 
-Finally at round 10 the player is located in a field with a river crossing it, like in the beginning of round 3. At the end the encounter the final enemies: the Wingate family. This level is the one with the most positive mood in all the game as it holds that feeling through all of it.
+Finally at round 10 the player is located in a field with a river crossing it, like in the beginning of round 3. At the end the encounter the final enemies: the Wingate family. This level is the one with the most positive mood in all the game as it holds that feeling through all of it. click here to see the map.
  
