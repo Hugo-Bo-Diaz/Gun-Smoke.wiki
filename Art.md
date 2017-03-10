@@ -1,4 +1,4 @@
-# Art style
+## Art style
 
 The mood of this game is clearly old western. Every level is designed following this theme as well as the characters, as we can see in the following concept art for the NES version of the game:
 
