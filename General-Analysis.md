@@ -1,7 +1,7 @@
 Gun.Smoke is a vertical scrolling shooter  inspired by the Wild West which  deals with a bounty hunter who is after different criminals (the final boss of each stage) and has to defeat easier enemies (or avoid being hit by them) through the level. The game accepts a maximum of two players but only one simultaneously.
 Similar games: Sunset Riders, Commando, Big Challenge! Gun Fighter, 1942.
 
-# History
+### History
 
 Gun.Smoke is an arcade game developed by Capcom and designed by Yoshiki Okamoto which was released in 1985. Its original soundtrack was composed by Ayako Mori and when on August 25, 1986, the soundtrack was released, 2 unused tracks were discovered.
 In January 27, 1988 a modified version of the game was released for the NES and the Famicom Disk System.
@@ -15,7 +15,7 @@ The game has been ported to:
 -The Amstrad CPC where the game was called Desperado. For this platform a sequel called Desperado 2 was released.
 -The ZX Spectrum.
 
-# Technical profile (arcade version)
+## Technical profile (arcade version)
 
 * Cabinet style: Upright / standard.
 * Main CPU: Zilog Z80 (@ 4 MHz).
