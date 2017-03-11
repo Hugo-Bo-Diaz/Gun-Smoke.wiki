@@ -23,15 +23,15 @@ The game has been ported to:
 * Main CPU: Zilog Z80 (@ 4 MHz).
 * Sound CPU: Zilog Z80 (@3MHz.
 * Sound Chips: 2x Yamaha YM2203 (1.5MHz).
-* Monitor:
-   -Orientation: Vertical.
-   -Scan frequency: 60.0 Hz.
-   -Scan Period: 16.7 mSec.
-   -Active video: 15.3 mSec.
-   -Video delay: 1.2 mSec.
-   -Sync pulse: 0.2 mSec.
-   -Resolution: 256 x 224.
-   -CTR: Color.
+* Monitor:  
+   -Orientation: Vertical.  
+   -Scan frequency: 60.0 Hz.  
+   -Scan Period: 16.7 mSec.  
+   -Active video: 15.3 mSec.  
+   -Video delay: 1.2 mSec.  
+   -Sync pulse: 0.2 mSec.  
+   -Resolution: 256 x 224.  
+   -CTR: Color.  
 * Control: 8-way joystick.
 * Buttons: 3.
 
