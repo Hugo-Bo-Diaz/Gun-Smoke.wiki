@@ -36,4 +36,4 @@ The game has been ported to:
 * Buttons: 3.
 
 ![](https://www.arcade-museum.com/images/118/1181242121248.jpg)
- Gun.Smoke cabinet
+Gun.Smoke cabinet
