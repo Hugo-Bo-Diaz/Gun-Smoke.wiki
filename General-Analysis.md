@@ -34,3 +34,5 @@ The game has been ported to:
    -CTR: Color.
 * Control: 8-way joystick.
 * Buttons: 3.
+
+![](https://www.arcade-museum.com/images/118/1181242121248.jpg)
