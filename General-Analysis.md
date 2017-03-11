@@ -1,7 +1,8 @@
 Gun.Smoke is a vertical scrolling shooter  inspired by the Wild West which  deals with a bounty hunter who is after different criminals (the final boss of each stage) and has to defeat easier enemies (or avoid being hit by them) through the level. The game accepts a maximum of two players but only one simultaneously.
 Similar games: Sunset Riders, Commando, Big Challenge! Gun Fighter, 1942.
 
-![](https://www.arcade-museum.com/images/118/1181242121252.png)
+![](https://www.arcade-museum.com/images/118/1181242121252.png)  
+Gun.Smoke screenshot
 
 ### History
 
