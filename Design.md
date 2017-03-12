@@ -5,8 +5,8 @@ The game is about a town somewhere in the desert that’s being attack by numero
 
 #Items & objects
 
-
-***Image***
+|Image|Name|Hit points|Points|Description|Round where is found|
+|-----|:--:|:--------:|:----:|:---------:|-------------------:|
 
 
 #Gameplay
