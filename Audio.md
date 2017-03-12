@@ -52,8 +52,8 @@ In the following link you can find the folder with the sound effects, all the fi
 * gunsmoke-70: barrel hit
 * gunsmoke-71:
 * gunsmoke-74: boss hit
-* gunsmoke-75: bandit death
-* gunsmoke-76: bomber death
+* gunsmoke-75: bandit/sniper death
+* gunsmoke-76: bomber/rifleman death
 * gunsmoke-77:
 * gunsmoke-78:
 * gunsmoke-79: tnt explosion
