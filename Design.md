@@ -38,7 +38,23 @@ The game is about a town somewhere in the desert that’s being attack by numero
 |![](http://cdn.wikimg.net/strategywiki/images/0/09/Gun.Smoke_ARC_enemy_native_sniper.png)|Native Sniper|1|--|Native sniper shoots from tends and have a long range. Can’t be killed while he’s appearing animation is activated.|6|
 |![](http://cdn.wikimg.net/strategywiki/images/f/f3/Gun.Smoke_ARC_enemy_native_bowman.png)|Native Archer|2|--| Behaves as the blue rifleman but this one moves more to the front instead of going back all the time. Hitting an arrow with a bullet can make the arrow disappear.|6|
 |![](http://cdn.wikimg.net/strategywiki/images/d/de/Gun.Smoke_ARC_enemy_native_hatchet.png)|Native Axe Thrower|--|--| This enemy appears from the top of the screen and throws pairs of axes. Axes behave as the arrows do so they can be shot down.|6|
-|![](http://i.imgur.com/T2Fu3Mj.png)|Bull|Immortal|--| Remains unoffensive until Billy shoots it. Once he is hit, he begins moving forward and its speed is increased by every shot. Horse is instantly killed if it’s hit by the bull. |All|
+|![](http://i.imgur.com/T2Fu3Mj.png)|Bull|Immortal|--| Remains unoffensive until Billy shoots it. Once he is hit, he begins moving forward and its speed is increased by every shot. Horse is instantly killed if it’s hit by the bull. |--|
+
+#Bosses
+
+|Image|Name|Hit points|Points|Description|Round where is found|
+|-----|:--:|:--------:|:----:|:---------:|-------------------:|
+|![](http://cdn.wikimg.net/strategywiki/images/5/50/Gun.Smoke_ARC_boss_1.png)|Master|4|10000| Is the most common enemy. They move more or less in circles and they fire persistently when the player is in range. Usually big groups of them are formed and if they are not killed fast, they end at the back of the player so killing them becomes more difficult. |1|
+|![](http://cdn.wikimg.net/strategywiki/images/8/85/Gun.Smoke_ARC_boss_2.png)|Roy|4|12000|This ones attacks Billy from hight places such as balconies and cliffs.|2|
+|![](http://cdn.wikimg.net/strategywiki/images/6/6c/Gun.Smoke_ARC_boss_3.png)|Ninja|4|15000|This enemy attacks Billy throwing dynamite to the ground. Dynamite can be picked up by the player walking through it while it has not begin to shine. Dynamite affects enemies as well.|3|
+|![](http://cdn.wikimg.net/strategywiki/images/1/1c/Gun.Smoke_ARC_boss_4.png)|Cutter|5|15000| Rifleman appears from the top of the screen (he can sometimes appear from other sides) and shoots three bullets at the same time at Billy. Rifleman usually fires three or four times before leaving the screen going in the same direction he came from. He can´t shoot while moving and has limited angles where he can shoot. |4|
+|![](http://cdn.wikimg.net/strategywiki/images/c/ca/Gun.Smoke_ARC_boss_5.png)| Pig Joe|6|20000| Rifleman appears from the top of the screen (he can sometimes appear from other sides) and shoots three bullets at the same time at Billy. Rifleman usually fires three or four times before leaving the screen going in the same direction he came from. He can´t shoot while moving and has limited angles where he can shoot.|5|
+|![](http://cdn.wikimg.net/strategywiki/images/b/bc/Gun.Smoke_ARC_boss_6.png)|Wolf Chief|4|80000| Rifleman appears always  from the top of the screen and shoots three bullets at the same time at Billy. Rifleman usually fires three or four times before leaving the screen going in the same direction he came from. He can´t shoot while moving and has limited angles where he can shoot. |6|
+|![](http://cdn.wikimg.net/strategywiki/images/f/fd/Gun.Smoke_ARC_boss_7.png)|Goldsmith|4|20000|He moves horizontally and goes out of the screen after taking a short hop. Knifer can only kill Billy with direct contact and he’s only vulnerable when he’s pon the ground.|7|
+|![](http://cdn.wikimg.net/strategywiki/images/e/e0/Gun.Smoke_ARC_boss_8.png)|Los Pubro|6|25000| Sniper shoots from windows or caves and have a long range. Can’t be killed while he’s appearing animation is activated. |8|
+|![](http://cdn.wikimg.net/strategywiki/images/5/53/Gun.Smoke_ARC_boss_9.png)|Fat Man|4|30000| He does the same as grey gunman but can appear jumping from a side of the screen. |9|
+|![](http://cdn.wikimg.net/strategywiki/images/f/fa/Gun.Smoke_ARC_boss_10.png)|Wingate Family|4|80000|Native sniper shoots from tends and have a long range. Can’t be killed while he’s appearing animation is activated.|10|
+
 
 #Gameplay
 
