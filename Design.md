@@ -27,9 +27,8 @@ The game is about a town somewhere in the desert that’s being attack by numero
 
 Gunsmoke is a scrolling shooter game on which the screen scrolls vertically, from the upper part to the lowest one.  During each level, you have to shoot all the enemies that you can and doge their shoots so you don’t get killed, you can also die if you get struck by one of them.  You also have to doge obstacles, like rivers and buildings, so you can progress.
 
-All enemies only need one shot to be killed except the bosses, who have a life bar of four to six blocks. This increments the difficulty as you encounter them at the end of each level.
 
-However there are several items that can help the player to upgrade their defense and shoots or can also downgrade it.  
+All Items are found inside barrels, in order to get them you have to destroy it. Some items works as power ups, some as power downs, and some only just give you points. These items can be really helpfull to kill the enemies and defeat the bosses.  
 
 ##controls
 
