@@ -3,6 +3,12 @@
 The game is about a town somewhere in the desert that’s being attack by numerous criminals, and it’s up to Billy Bob, a fortune hunter, to defeat them all. On the arcade version there are ten bandits: Master, Roy, Ninja, Cutter, Pig Joe, Wolf Chief, Goldsmith, Los Pubro, Fat Man and the Wingate family with three brothers. Once they’re all defeated, Billy Bob gets his reward and continues with his journey, although the criminals won’t wait long to come back again.
 
 
+#Items & objects
+
+
+***Image***
+
+
 #Gameplay
 
 Gunsmoke is a scrolling shooter game on which the screen scrolls vertically, from the upper part to the lowest one.  During each level, you have to shoot all the enemies that you can and doge their shoots so you don’t get killed, you can also die if you get struck by one of them.  You also have to doge obstacles, like rivers and buildings, so you can progress.
