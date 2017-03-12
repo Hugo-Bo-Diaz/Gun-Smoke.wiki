@@ -38,7 +38,7 @@ The game is about a town somewhere in the desert that’s being attack by numero
 |![](http://cdn.wikimg.net/strategywiki/images/0/09/Gun.Smoke_ARC_enemy_native_sniper.png)|Native Sniper|1|--|Native sniper shoots from tends and have a long range. Can’t be killed while he’s appearing animation is activated.|6|
 |![](http://cdn.wikimg.net/strategywiki/images/f/f3/Gun.Smoke_ARC_enemy_native_bowman.png)|Native Archer|2|--| Behaves as the blue rifleman but this one moves more to the front instead of going back all the time. Hitting an arrow with a bullet can make the arrow disappear.|6|
 |![](http://cdn.wikimg.net/strategywiki/images/d/de/Gun.Smoke_ARC_enemy_native_hatchet.png)|Native Axe Thrower|--|--| This enemy appears from the top of the screen and throws pairs of axes. Axes behave as the arrows do so they can be shot down.|6|
-|![](http://i.imgur.com/T2Fu3Mj.png)|Bull|Immortal|--| Remains unoffensive until Billy shoots it. Once he is hit, he begins moving forward and its speed is increased by every shot. Horse is instantly killed if it’s hit by the bull. |--|
+|![](http://i.imgur.com/T2Fu3Mj.png)|Bull|Immortal|--| Remains unoffensive until Billy shoots it. Once he is hit, he begins moving forward and its speed is increased by every shot. Horse is instantly killed if it’s hit by the bull. |3, 4, 8|
 
 #Bosses
 
