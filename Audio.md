@@ -41,5 +41,31 @@ Track List
 
 # **SFX**
 
-Herw we will write about the audio  
-(W.I.P.)
+In the following link you can find the folder with the sound effects, all the files are in .wav format.
+[Gun.Smoke: SFX](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/tree/master/Gun.Smoke_Audio/Gun.Smoke_sfx)
+* gunsmoke-61: shoot
+* gunsmoke-65: 
+* gunsmoke-66:
+* gunsmoke-67:
+* gunsmoke-68:
+* gunsmoke-69:
+* gunsmoke-70: barrel hit
+* gunsmoke-71:
+* gunsmoke-74: boss hit
+* gunsmoke-75: bandit death
+* gunsmoke-76: bomber death
+* gunsmoke-77:
+* gunsmoke-78:
+* gunsmoke-79: tnt explosion
+* gunsmoke-80: horse ride
+* gunsmoke-83:
+* gunsmoke-84:
+* gunsmoke-85: boss death
+* gunsmoke-86: 
+* gunsmoke-87:
+* gunsmoke-88:
+* gunsmoke-89: power up
+* gunsmoke-90: stage 2 train 1
+* gunsmoke-91: stage 2 train 2
+* gunsmoke-92:
+
