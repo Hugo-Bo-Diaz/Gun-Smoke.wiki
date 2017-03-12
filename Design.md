@@ -15,4 +15,4 @@ However there are several items that can help the player to upgrade their defens
 
 The controls are very simple: with the pad you move your character around; and you have three buttons to shoot, the farther on the left shoots on that direction, the one on the center right in front of the character and the right one in that direction. You can make different combinations of these three so you can do multiple shoots in every direction.
 
-![](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/blob/master/Wiki%20Materials/Controls/1181242121248.jpg?raw=true)    ![](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/blob/master/Wiki%20Materials/Controls/gunsmoke_lg.png?raw=true)
+![](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/blob/master/Wiki%20Materials/Controls/gunsmoke_lg.png?raw=true)
