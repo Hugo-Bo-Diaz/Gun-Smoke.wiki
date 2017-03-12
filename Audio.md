@@ -44,8 +44,8 @@ Track List
 In the following link you can find the folder with the sound effects, all the files are in .wav format.
 
 [Gun.Smoke: SFX](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/tree/master/Gun.Smoke_Audio/Gun.Smoke_sfx)
-* gunsmoke-61: shoot
-* gunsmoke-65: UI character written
+* gunsmoke-61: shot
+* gunsmoke-65: UI shots
 * gunsmoke-66:
 * gunsmoke-67:
 * gunsmoke-68:
