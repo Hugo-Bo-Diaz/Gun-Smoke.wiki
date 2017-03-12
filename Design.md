@@ -17,7 +17,7 @@ The game is about a town somewhere in the desert that’s being attack by numero
 |![](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/blob/master/Wiki%20Materials/Items%20-%20objects/Skulls.png)|Skull|--|--|Deletes one life|From round 6|
 |![](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/blob/master/Wiki%20Materials/Items%20-%20objects/Cow.png)|Cow|--|20 000|This item only gives points to the player| From round 3|
 |![](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/blob/master/Wiki%20Materials/Items%20-%20objects/Dragonfly.png)|Dragonfly|--|10 000|This item only gives points to the player, it can stay still or move|From round 6|
-|https://github.com/Hugo-Bo-Diaz/Gun-Smoke/blob/master/Wiki%20Materials/Items%20-%20objects/Bottle1.png|Bottle|--|1000|This item only gives points to the player|All|
+|![](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/blob/master/Wiki%20Materials/Items%20-%20objects/Bottle1.png)|Bottle|--|1000|This item only gives points to the player|All|
 |![](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/blob/master/Wiki%20Materials/Items%20-%20objects/Bottle2.png)|Flask|--|1000|This item only gives points to the player|All|
 |![](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/blob/master/Wiki%20Materials/Items%20-%20objects/Bag.png)|Bag|--|1000|All|
 |![](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/blob/master/Wiki%20Materials/Items%20-%20objects/Star.png)|Star|--|10 000|This item only gives points to the player| From round 4|
