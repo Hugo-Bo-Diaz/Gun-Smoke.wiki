@@ -23,7 +23,7 @@ The mood of this game is clearly old western. Every level is designed following 
 All the levels follow the same style, as all of them have an old western theme, the most notable change is the scenery.
 In round 1 the player finds themselves in a classic old western town terrorized by Master and his bandits. The mood of this level stays neutral all the time as there is no major changes on it. Click [here](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/blob/master/Gun.Smoke_Images/Maps/map1.png) to see the map.
 
-In round 2 we find a train that has been taken by Ray and the player has to get to him in order to get the train back on track. This level’s mood it’s pretty similar to the first one. Click [here](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/blob/master/Gun.Smoke_Images/Maps/map2.png) to see the map.
+In round 2 we find a train that has been taken by Roy and the player has to get to him in order to get the train back on track. This level’s mood it’s pretty similar to the first one. Click [here](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/blob/master/Gun.Smoke_Images/Maps/map2.png) to see the map.
 
 Round 3 is settled in a fielded canyon alongside a river. As they advance through it they encounter the Ninja the boss of the zone. This level’s mood is a happier one compared to the others as the dominant color on it is green and it’s the same through all the level. Click [here](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/blob/master/Gun.Smoke_Images/Maps/map3.png) to see the map.
 
