@@ -22,6 +22,24 @@ The game is about a town somewhere in the desert that’s being attack by numero
 |![](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/blob/master/Wiki%20Materials/Items%20-%20objects/Bag.png)|Bag|--|1000|All|
 |![](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/blob/master/Wiki%20Materials/Items%20-%20objects/Star.png)|Star|--|10 000|This item only gives points to the player| From round 4|
 
+#Enemies
+
+|Image|Name|Hit points|Points|Description|Round where is found|
+|-----|:--:|:--------:|:----:|:---------:|-------------------:|
+|![](http://cdn.wikimg.net/strategywiki/images/e/e3/Gun.Smoke_ARC_enemy_gunman.png)|Grey Gunman|1|200| Is the most common enemy. They move more or less in circles and they fire persistently when the player is in range. Usually big groups of them are formed and if they are not killed fast, they end at the back of the player so killing them becomes more difficult. |1-5, 7-10|
+|![](http://cdn.wikimg.net/strategywiki/images/d/d2/Gun.Smoke_ARC_enemy_gunman_B.png)| Pistol Bandit (purple) |1|--|This ones attacks Billy from hight places such as balconies and cliffs.|1-5, 7-10|
+|![](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/blob/master/Wiki%20Materials/Items%20-%20objects/Bullets.png)|Bullets|--|--|Increases the speed of the shoots|From round 3|
+|![](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/blob/master/Wiki%20Materials/Items%20-%20objects/Rifle.png)|Rifle|--|--|Increases the range of shooting|All|
+|![](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/blob/master/Wiki%20Materials/Items%20-%20objects/Horse.png)|Horse|3|--|Increases the speed of the player more than the boots do and offers protection|All|
+|![](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/blob/master/Wiki%20Materials/Items%20-%20objects/Pow.png)|Pow|--|--|This item gets rid of most enemies in the screen|All|
+|![](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/blob/master/Wiki%20Materials/Items%20-%20objects/Yashichi.png)|Yashichi|--|--|This item offers an extra life|From round 6|
+|![](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/blob/master/Wiki%20Materials/Items%20-%20objects/Skulls.png)|Skull|--|--|Deletes one life|From round 6|
+|![](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/blob/master/Wiki%20Materials/Items%20-%20objects/Cow.png)|Cow|--|20 000|This item only gives points to the player| From round 3|
+|![](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/blob/master/Wiki%20Materials/Items%20-%20objects/Dragonfly.png)|Dragonfly|--|10 000|This item only gives points to the player, it can stay still or move|From round 6|
+|![](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/blob/master/Wiki%20Materials/Items%20-%20objects/Bottle1.png)|Bottle|--|1000|This item only gives points to the player|All|
+|![](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/blob/master/Wiki%20Materials/Items%20-%20objects/Bottle2.png)|Flask|--|1000|This item only gives points to the player|All|
+|![](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/blob/master/Wiki%20Materials/Items%20-%20objects/Bag.png)|Bag|--|1000|All|
+|![](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/blob/master/Wiki%20Materials/Items%20-%20objects/Star.png)|Star|--|10 000|This item only gives points to the player| From round 4|
 
 #Gameplay
 
