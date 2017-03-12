@@ -28,9 +28,11 @@ The game is about a town somewhere in the desert that’s being attack by numero
 |-----|:--:|:--------:|:----:|:---------:|-------------------:|
 |![](http://cdn.wikimg.net/strategywiki/images/e/e3/Gun.Smoke_ARC_enemy_gunman.png)|Grey Gunman|1|200| Is the most common enemy. They move more or less in circles and they fire persistently when the player is in range. Usually big groups of them are formed and if they are not killed fast, they end at the back of the player so killing them becomes more difficult. |1-5, 7-10|
 |![](http://cdn.wikimg.net/strategywiki/images/d/d2/Gun.Smoke_ARC_enemy_gunman_B.png)| Pistol Bandit (purple) |1|--|This ones attacks Billy from hight places such as balconies and cliffs.|1-5, 7-10|
-|![](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/blob/master/Wiki%20Materials/Items%20-%20objects/Bullets.png)|Bullets|--|--|Increases the speed of the shoots|From round 3|
-|![](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/blob/master/Wiki%20Materials/Items%20-%20objects/Rifle.png)|Rifle|--|--|Increases the range of shooting|All|
-|![](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/blob/master/Wiki%20Materials/Items%20-%20objects/Horse.png)|Horse|3|--|Increases the speed of the player more than the boots do and offers protection|All|
+|![](http://i.imgur.com/gpHDGLW.png)|Bomber|1|300|This enemy attacks Billy throwing dynamite to the ground. Dynamite can be picked up by the player walking through it while it has not begin to shine. Dynamite affects enemies as well.|1-5, 7-10|
+|![](http://cdn.wikimg.net/strategywiki/images/3/39/Gun.Smoke_ARC_enemy_rifleman_B.png)|Rifleman (blue)
+|2|--| Rifleman appears from the top of the screen (he can sometimes appear from other sides) and shoots three bullets at the same time at Billy. Rifleman usually fires three or four times before leaving the screen going in the same direction he came from. He can´t shoot while moving and has limited angles where he can shoot. |1-5, 7-10|
+|![](http://cdn.wikimg.net/strategywiki/images/3/33/Gun.Smoke_ARC_enemy_rifleman.png)| Rifleman (purple) |2|--|Rifleman appears always  from the top of the screen and shoots three bullets at the same time at Billy. Rifleman usually fires three or four times before leaving the screen going in the same direction he came from. He can´t shoot while moving and has limited angles where he can shoot.
+|1-5, 7-10|
 |![](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/blob/master/Wiki%20Materials/Items%20-%20objects/Pow.png)|Pow|--|--|This item gets rid of most enemies in the screen|All|
 |![](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/blob/master/Wiki%20Materials/Items%20-%20objects/Yashichi.png)|Yashichi|--|--|This item offers an extra life|From round 6|
 |![](https://github.com/Hugo-Bo-Diaz/Gun-Smoke/blob/master/Wiki%20Materials/Items%20-%20objects/Skulls.png)|Skull|--|--|Deletes one life|From round 6|
